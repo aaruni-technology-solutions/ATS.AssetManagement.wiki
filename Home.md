@@ -1,0 +1,3 @@
+Welcome to the ATS.AssetManagement wiki!
+Objective of this project is design & develop platform APIs to launch PaaS & SaaS subscription service to manage Fixed Assets for small & medium business owners as well as large enterprises.
+Fixed asset management involves 5 phases of Fixed Asset Management lifecycle. These 5 phase of Fixed Asset managemetn are Acquire, Allocate, Maintain, Audit & Retire fixed asset.
